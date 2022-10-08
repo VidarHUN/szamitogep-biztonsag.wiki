@@ -27,6 +27,7 @@
   1. Specific to the target system
   2. Clearly specify which security requirements are affected
 
+
 Egy listát kellene adni arra, hogy az egyes pontok szerint milyen támadásokat lehet a rendszer ellen csinálni és azok ellen, hogyan lehet védekezni.
 
 ## Threat assessment

@@ -9,7 +9,8 @@
 ## Identify security requirements and objectives
 
 – Security requirements: CIA (+3A for software security)
-  - Confidentiality – read access: each user its own personal data, admin anything
+  - Confidentiality
+      - read access: each user its own personal data, admin anything
   - Integrity – modification
   - Availability – access to the system
   - Authentication – who is the entity?

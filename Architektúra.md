@@ -1,15 +1,15 @@
-# Architectúra
+# Architektúra
 
 ## Identify the Target of Evaluation
 
-- Definialni a rendszer határait és a rajtunk kívül álló komponensekkel való kommunikáció jelölése.
+- Definiálni a rendszer határait és a rajtunk kívül álló komponensekkel való kommunikáció jelölése. ![](https://github.com/VidarHUN/szamitogep-biztonsag/blob/master/diagrams/functionality_usecase.png)
 - Az így kapott ábrán támadhatósági pontokat jelölni és példákat adni arra, hogy hogyan támadható az.
-- Ide elég egy use-case szerű diagram
+- Ide elég egy use-case szerű diagram ![](https://github.com/VidarHUN/szamitogep-biztonsag/blob/master/diagrams/functionality_usecase.png)
 
 ## Identify security requirements and objectives
 
 – Security requirements: CIA (+3A for software security)
-  - Confidentiality – read access
+  - Confidentiality – read access: each user its own personal data, admin anything
   - Integrity – modification
   - Availability – access to the system
   - Authentication – who is the entity?

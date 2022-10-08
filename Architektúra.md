@@ -10,10 +10,15 @@
 
 – Security requirements: CIA (+3A for software security)
   - Confidentiality
-      - read access: each user its own personal data, admin anything
-  - Integrity – modification
-  - Availability – access to the system
-  - Authentication – who is the entity?
+      - read access: each user its **own** personal data, admin anything
+  - Integrity
+      - write access: each user can modify their **own** personal data, admin anything
+      - editing comments: each user can edit/delete only their own comments
+      - deleting CAFF: only admin can delete CAFF files
+  - Availability – access to the system (NO IDEA)
+  - Authentication
+      - each user (including admins) can only use the system after a successful login
+      - each user can create a user account
   - Authorization – can the entity do that?
   - Auditing (aka non-repudiation) – proof of performed activities
 – Security objectives should be

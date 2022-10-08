@@ -19,8 +19,10 @@
   - Authentication
       - each user (including admins) can only use the system after a successful login
       - each user can create a user account
-  - Authorization – can the entity do that?
-  - Auditing (aka non-repudiation) – proof of performed activities
+  - Authorization
+      - editing user data, deletion of CAFF files can be done by admins
+  - Auditing (aka non-repudiation)
+      - every user/admin action must be logged
 – Security objectives should be
   1. Specific to the target system
   2. Clearly specify which security requirements are affected

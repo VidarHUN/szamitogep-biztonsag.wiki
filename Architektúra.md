@@ -15,7 +15,9 @@
       - write access: each user can modify their **own** personal data, admin anything
       - editing comments: each user can edit/delete only their own comments
       - deleting CAFF: only admin can delete CAFF files
-  - Availability – access to the system (NO IDEA)
+  - Availability
+      - users should be able to create accounts at any time
+      - admins should be able to log in at any time
   - Authentication
       - each user (including admins) can only use the system after a successful login
       - each user can create a user account
@@ -23,10 +25,26 @@
       - editing user data, deletion of CAFF files can be done by admins
   - Auditing (aka non-repudiation)
       - every user/admin action must be logged
-– Security objectives should be
-  1. Specific to the target system
-  2. Clearly specify which security requirements are affected
 
+– Security requirements & objectives:
+  1. Confidentiality:
+      - Protection of personal data from external and internal attackers
+      - Objective: encryption, access control
+  2. Integrity:
+      - users should be able to edit their own comments only
+      - Objective: access control
+  3. Availability:
+      - the system should be available for admins at any time
+      - Objective: protection against DoS
+  4. Authentication:
+      - users can modify their password only if they have the current password
+      - Objective: user authentication
+  5. Authorization:
+      - only admin users should have access to admin view/tools
+      - Objective: user management, access control
+  6. Auditing:
+      - sign in attempts, data modification must be recorded
+      - logging
 
 Egy listát kellene adni arra, hogy az egyes pontok szerint milyen támadásokat lehet a rendszer ellen csinálni és azok ellen, hogyan lehet védekezni.
 

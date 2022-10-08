@@ -51,9 +51,12 @@ Egy listát kellene adni arra, hogy az egyes pontok szerint milyen támadásokat
 ## Threat assessment
 
 – Type of assets:
-  - physical (equipment),
-  - human, and
-  - logical (data and information stored and/or processed)
+  - physical (equipment):
+    - Servers, network hardware
+  - human
+    - u
+  - logical (data and information stored and/or processed):
+    - 
 – Document use cases of the system (iteratively)
   - Take a typical scenario
   - What are the physical and human assets involved?
@@ -65,6 +68,8 @@ Megnevezni, hogy a mi rendszerünkben milyen assetek vannak és azok hogyan érh
 Itt már csinálni kell egy use-case diagramot.
 
 Itt már csinálni kell a rendszer belső működéséről egy állapotgépet.
+
+![](https://github.com/VidarHUN/szamitogep-biztonsag/blob/master/diagrams/threat_assessment.png)
 
 - Identify weaknesses – potential points of attack
 – Identify possible attack interfaces

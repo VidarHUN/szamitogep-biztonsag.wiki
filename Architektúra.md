@@ -83,29 +83,29 @@ Itt már csinálni kell a rendszer belső működéséről egy állapotgépet.
 
 Ennél a pontnál használni kell a STRIDE-ot. (Spoofing, Tampering, Repudiation, Information disclosure, Denial of service, Elevation of privilege).
 
-* spoofing:
-> * Customer tries to delete a CAFF file
-> * Customer tries to add a file to their list of paid files without paying for it
-> * Customer tries to view another customer's personal data
+- spoofing:
+  - Customer tries to delete a CAFF file
+  - Customer tries to add a file to their list of paid files without paying for it
+  - Customer tries to view another customer's personal data
 
 
-* tampering:
-> * Attacker tampers with any of the databases
-> * CAFF files database: modifies, deletes or adds CAFF files
-> * Comments database: deletes comments, or adds comments under a different user's name
-> * User database: attacker tampers with the list of CAFF files the user paid for
+- tampering:
+  - Attacker tampers with any of the databases
+  - CAFF files database: modifies, deletes or adds CAFF files
+  - Comments database: deletes comments, or adds comments under a different user's name
+  - User database: attacker tampers with the list of CAFF files the user paid for
 
-* Repudiation:
-> * customer tries to upload a CAFF file under a different name
+- Repudiation:
+  - customer tries to upload a CAFF file under a different name
 
-* Information disclosure:
-> * attacker tries to extract data by SQL injection through the login interface
+- Information disclosure:
+  - attacker tries to extract data by SQL injection through the login interface
 
-* Denial of service:
-> * attacker restricts an authorized user from accessing resources that they should be able to access
+- Denial of service:
+  - attacker restricts an authorized user from accessing resources that they should be able to access
 
-* Elevation of privilege:
-> * an attacker gains admin access to Webshop by exploiting the fact that Webshop admin uses weak username and password combination
+- Elevation of privilege:
+  - an attacker gains admin access to Webshop by exploiting the fact that Webshop admin uses weak username and password combination
 
 ## Component diagram
 

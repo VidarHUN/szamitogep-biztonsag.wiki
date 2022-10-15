@@ -109,7 +109,30 @@ Ennél a pontnál használni kell a STRIDE-ot. (Spoofing, Tampering, Repudiation
 
 ## Component diagram
 
-Komponens diagram rajzolása.
+![](https://github.com/VidarHUN/szamitogep-biztonsag/blob/master/diagrams/component.png)
+
+A rendszer több komponensből áll, amiket a fent látható ábra mutat. A rendszer összesen nyolc interfészt nyújt a felhasználók számára.
+
+- **CAFF feltöltés**: Ezen az interfészen keresztül tudnak a felhasználók CAFF fájlokat feltölteni.
+- **CAFF letöltés**: Ezen az interfészen keresztül tudnak a felhasználók CAFF fájlokat letölteni.
+- **CAFF keresése**: Ezen az interfészen keresztül tudnak a felhasználók CAFF fájlokat keresni.
+- **Felhasználói fiók létrehozása**: A felhasználók képesek maguknak felhasználói fiókot létrehozni.
+- **Bejelentkezés**: A felhasználók ezen az interfészen keresztül tudnak bejelentkezni a rendszerbe.
+- **Felhasználói adat módosítása**: Ezen az interfészen keresztül módosíthatja a felhasználó vagy az adminisztrátor a felhasználó adatait.
+- **Felhasználó törlése**: A felhasználó törölheti a saját fiókját, illetve az adminisztrátor is.
+- **CAFF megjegyzés**: A felhasználók képesek megjegyzéseket fűzni a CAFF fájlokhoz.
+
+A felhasználói és személyes adatokat a felhasználói adatbázisban tároljuk. Az adatok kezeléséhez külön logikai komponens tartozik.
+A megjegyzések és a CAFF fájlok hasonló logika alapján lesznek tárolva. Mivel tudni kell, hogy a CAFF fájlok kihez tartoznak,
+ezért a felhasználók azonosítójának megszerzéséhez egy interészt kell definiálni a CAFF kezelő és a Felhasználói adatkezelő között.
+Egyazon indok miatt kell a megjegyzés kezelő komponens és a Felhasználói adatkezelő komponens között is egy interfész. Emellett 
+mindhárom logikai komponens naplózza tevékenységeit.
+
+![](https://github.com/VidarHUN/szamitogep-biztonsag/blob/master/diagrams/sec_component.png)
+
+A rendszer szempontjából kritikus fontosságú erőforrások az adatbázisok és a napló, ezért ezeket <<critical>> sztereotípiával láttuk el.
+A kritikus fontosságú adatbázisokat, amik a CAFF adatbázis, Felhasználói adatbázis és a Megjegyzés adatbázis kritikus fontássú címkékkel láttuk el. Ezenfelül minden logikai komponens és adatbázis közötti függést ellátunk olyan sztereotípiával, amik jelzik a művelet során
+biztosítandó biztonsági követelményeket.
 
 ## Sequence diagrams
 

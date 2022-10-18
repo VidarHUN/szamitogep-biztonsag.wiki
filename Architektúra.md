@@ -134,7 +134,7 @@ and the User data handler. Besides all four logic components log their activitie
 ![](https://github.com/VidarHUN/szamitogep-biztonsag/blob/master/diagrams/sec_component.png)
 
 The databases and the log are critical resources from the point of view of the system, which is why
-we labeled them with the <<critical>> stereotype. Critically important databases such as the CAFF
+we labeled them with the `<<critical>>` stereotype. Critically important databases such as the CAFF
 database, User database, and Comment database have been labeled as critical. In addition, we provide
 the dependencies between all logical components and databases with stereotypes that indicate during
 the operation safety requirements to be ensured.

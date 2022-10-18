@@ -111,28 +111,33 @@ Ennél a pontnál használni kell a STRIDE-ot. (Spoofing, Tampering, Repudiation
 
 ![](https://github.com/VidarHUN/szamitogep-biztonsag/blob/master/diagrams/component.png)
 
-A rendszer több komponensből áll, amiket a fent látható ábra mutat. A rendszer összesen nyolc interfészt nyújt a felhasználók számára.
+The system consists of several components, which are shown in the figure above. The system provides
+a total of nine interfaces for users.
 
-- **CAFF feltöltés**: Ezen az interfészen keresztül tudnak a felhasználók CAFF fájlokat feltölteni.
-- **CAFF letöltés**: Ezen az interfészen keresztül tudnak a felhasználók CAFF fájlokat letölteni.
-- **CAFF keresése**: Ezen az interfészen keresztül tudnak a felhasználók CAFF fájlokat keresni.
-- **Felhasználói fiók létrehozása**: A felhasználók képesek maguknak felhasználói fiókot létrehozni.
-- **Bejelentkezés**: A felhasználók ezen az interfészen keresztül tudnak bejelentkezni a rendszerbe.
-- **Felhasználói adat módosítása**: Ezen az interfészen keresztül módosíthatja a felhasználó vagy az adminisztrátor a felhasználó adatait.
-- **Felhasználó törlése**: A felhasználó törölheti a saját fiókját, illetve az adminisztrátor is.
-- **CAFF megjegyzés**: A felhasználók képesek megjegyzéseket fűzni a CAFF fájlokhoz.
+- **CAFF payment**: Users can "buy" CAFF files through this interface.
+- **CAFF upload**: Through this interface, users can upload CAFF files.
+- **CAFF download**: Users can download CAFF files through this interface.
+- **Search for CAFF**: Through this interface, users can search for CAFF files.
+- **Create a user account**: Users can create a user account for themselves.
+- **Sign in**: Users can sign in to the system through this interface.
+- **Change user data**: Through this interface, the user or the administrator can change the user's data.
+- **Delete user**: The user can delete his account, as well as the administrator.
+- **CAFF Comment**: Users can add comments to CAFF files.
 
-A felhasználói és személyes adatokat a felhasználói adatbázisban tároljuk. Az adatok kezeléséhez külön logikai komponens tartozik.
-A megjegyzések és a CAFF fájlok hasonló logika alapján lesznek tárolva. Mivel tudni kell, hogy a CAFF fájlok kihez tartoznak,
-ezért a felhasználók azonosítójának megszerzéséhez egy interészt kell definiálni a CAFF kezelő és a Felhasználói adatkezelő között.
-Egyazon indok miatt kell a megjegyzés kezelő komponens és a Felhasználói adatkezelő komponens között is egy interfész. Emellett 
-mindhárom logikai komponens naplózza tevékenységeit.
+User, personal, and payment data are stored in the user database. There is a separate logical component
+for user data management. Comments and CAFF files will be stored using similar logic. Because you need to know 
+who the CAFF files belong to, therefore, to obtain the user's ID, an interface must be defined
+between the CAFF manager and the User data handler. For the same reason, an interface is also needed
+between the Comment handler component and the User data handler component and between the Payment handler
+and the User data handler. Besides all four logic components log their activities.
 
 ![](https://github.com/VidarHUN/szamitogep-biztonsag/blob/master/diagrams/sec_component.png)
 
-A rendszer szempontjából kritikus fontosságú erőforrások az adatbázisok és a napló, ezért ezeket <<critical>> sztereotípiával láttuk el.
-A kritikus fontosságú adatbázisokat, amik a CAFF adatbázis, Felhasználói adatbázis és a Megjegyzés adatbázis kritikus fontássú címkékkel láttuk el. Ezenfelül minden logikai komponens és adatbázis közötti függést ellátunk olyan sztereotípiával, amik jelzik a művelet során
-biztosítandó biztonsági követelményeket.
+The databases and the log are critical resources from the point of view of the system, which is why
+we labeled them with the <<critical>> stereotype. Critically important databases such as the CAFF
+database, User database, and Comment database have been labeled as critical. In addition, we provide
+the dependencies between all logical components and databases with stereotypes that indicate during
+the operation safety requirements to be ensured.
 
 ## Sequence diagrams
 

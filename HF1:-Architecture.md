@@ -31,9 +31,9 @@ High-level overview of the system, including communication with external compone
 ![](https://github.com/VidarHUN/szamitogep-biztonsag/blob/master/diagrams/usecase.png)  
 `Fig. 2. Use case diagram depicting the two user types`
 
-## Identify security requirements and objectives
+## Security requirements and objectives
+### Security requirements (CIA + 3A)
 
-– Security requirements: CIA (+3A for software security)
   - Confidentiality
       - read access: each user its **own** personal data, admin anything
   - Integrity
@@ -51,27 +51,18 @@ High-level overview of the system, including communication with external compone
   - Auditing (aka non-repudiation)
       - every user/admin action must be logged
 
-– Security requirements & objectives:
-  1. Confidentiality:
-      - Protection of personal data from external and internal attackers
-      - Objective: encryption, access control
-  2. Integrity:
-      - users should be able to edit their own comments only
-      - Objective: access control
-  3. Availability:
-      - the system should be available for admins at any time
-      - Objective: protection against DoS
-  4. Authentication:
-      - users can modify their password only if they have the current password
-      - Objective: user authentication
-  5. Authorization:
-      - only admin users should have access to admin view/tools
-      - Objective: user management, access control
-  6. Auditing:
-      - sign in attempts, data modification must be recorded
-      - logging
+### Security requirements & objectives  
 
-## Threat assessment
+| Category | Security requirement | Security objective |
+|--|:--|:--|
+| Confidentiality | Protection of personal data from external/internal attackers. | encryption, access control |
+| Integrity | Users should be able to edit their own comments only. | access control |
+| Availability | The system should be available for admins at any time. | protection against DoS, UPS |
+| Authentication | Users can modify their password only if they have the current password. | user authentication |
+| Authorization | Only admin users should have access to admin view/tools. | user management, access control |
+| Auditing | Sign in attempts, data modification must be recorded. | logging |
+
+# Threat, risk, vulnerability assessment
 
 – Type of assets:
   - physical (equipment):

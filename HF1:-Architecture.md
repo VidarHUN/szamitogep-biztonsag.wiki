@@ -6,12 +6,28 @@ High-level overview of the system, including communication with external compone
 `Fig. 1. System environment`
 
 # Requirements
-## Use cases
+## Use cases  
 
-The following picture shows us a simple use case diagram. There are 2 actors who interract with the system. One of them is the User who can buy, upload, download and search for the CAFF files, and can also comment on uploaded files. The other actor is the Administrator, it has limited options like deleting CAFF files. They both can modify data, however, plain users can only modify their own user data.  
+### User management requirements
+
+| **Use case ID** | **Description**                                             |
+|-----------------|:------------------------------------------------------------|
+| UC01            | Users should be able to register to the site.               |
+| UC02            | Users with an account should be able to log in to the site. |
+| UC03            | Administrators should be able to delete other users' data.  |
+| UC04            | Administrators should be able to modify other users' data.  |
+
+### Requirements regarding CAFF files
+
+| **Use case ID** | **Description**                                             |
+|-----------------|:------------------------------------------------------------|
+| UC05            | Users should be able to upload CAFF files to the site.      |
+| UC06            | Users should be able to download CAFF files from the site.  |
+| UC07            | User should be able to search between uploaded CAFF files.  |
+| UC08            | Users should be able to comment on uploaded CAFF files.     |
  
-![](https://github.com/VidarHUN/szamitogep-biztonsag/blob/master/diagrams/functionality_usecase.png)
-`Fig. 2. Functional use cases`
+![](https://github.com/VidarHUN/szamitogep-biztonsag/blob/master/diagrams/usecase.png)  
+`Fig. 2. Use case diagram depicting the two user types`
 
 ## Identify security requirements and objectives
 

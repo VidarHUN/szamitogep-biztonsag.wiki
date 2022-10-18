@@ -182,39 +182,39 @@ The use cases' correct and incorrect versions are always represented on the same
 ### Admin manages data
 
 ![adminmanagedata](https://github.com/VidarHUN/szamitogep-biztonsag/blob/master/diagrams/admin_managedata.png)  
-`Fig. 7. Process of managing user data`
+`Fig. 8. Process of managing user data`
 
----------biztos kell?-----------
+---------biztos kell?------------------------------------
 ### User modifies their data
 
 ![modify](https://user-images.githubusercontent.com/61846206/196489934-1cbc4f92-31d3-4ae8-8c29-cb65abe21edd.png)
--------------eddig-------------  
+-------------eddig--------------------------------------------------------------------------------  
 
 ### User uploads CAFF file
 
 ![caffupload](https://github.com/VidarHUN/szamitogep-biztonsag/blob/master/diagrams/user_caffupload.png)  
-`Fig. 8. Process of uploading a CAFF file`
+`Fig. 9. Process of uploading a CAFF file`
 
 ### User downloads CAFF file
 
 ![caffdownload](https://github.com/VidarHUN/szamitogep-biztonsag/blob/master/diagrams/user_download.png)  
-`Fig. 9. Process of downloading a CAFF file`
+`Fig. 10. Process of downloading a CAFF file`
 
 ### User searches CAFF file
 
 ![caffsearch](https://github.com/VidarHUN/szamitogep-biztonsag/blob/master/diagrams/user_caffsearch.png)  
-`Fig. 10. Process of searching a CAFF file`
+`Fig. 11. Process of searching a CAFF file`
 
------ biztos kell?---------
+----- biztos kell?---------------------------------------------------------------------------------
 ### User buys CAFF file
 
 ![buy](https://user-images.githubusercontent.com/61846206/196489810-8343b50a-7116-44e1-8a5d-18ae53be491a.png)  
 `Fig. 8. Process of uploading a CAFF file`
--------eddig-----------  
+-------eddig----------------------------------------------------------------------------------------  
 
 ### User comments under CAFF file
 
 ![comment](https://github.com/VidarHUN/szamitogep-biztonsag/blob/master/diagrams/user_comment.png)  
-`Fig. 11. Process of uploading a CAFF file`
+`Fig. 12. Process of uploading a CAFF file`
 
 # Security Testing

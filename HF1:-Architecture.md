@@ -58,33 +58,34 @@ High-level overview of the system, including communication with external compone
 | Confidentiality | Protection of personal data from external/internal attackers. | encryption, access control |
 | Integrity | Users should be able to edit their own comments only. | access control |
 | Availability | The system should be available for admins at any time. | protection against DoS, UPS |
-| Authentication | Users can modify their password only if they have the current password. | user authentication |
+| Authentication | Users can only use the system after a successful login attempt. | user authentication |
 | Authorization | Only admin users should have access to admin view/tools. | user management, access control |
 | Auditing | Sign in attempts, data modification must be recorded. | logging |
 
 # Threat, risk, vulnerability assessment
 
-– Type of assets:
+## Assets
+
+– Types of assets:
   - physical (equipment):
     - Servers, network hardware
   - human
     - u
   - logical (data and information stored and/or processed):
-    - 
+    - lol asd
+
+----- ez törölhető sztem ----
 – Document use cases of the system (iteratively)
   - Take a typical scenario
   - What are the physical and human assets involved?
   - Which logical assets exist in the physical assets?
   - Which logical assets are handled by human assets?
+----------------------eddig-----------------
 
-Megnevezni, hogy a mi rendszerünkben milyen assetek vannak és azok hogyan érhetőek el.
+![](https://github.com/VidarHUN/szamitogep-biztonsag/blob/master/diagrams/threat_assessment.png)  
+`Fig. 3. Data flow diagram of the system after the analysis of each use case`  
 
-Itt már csinálni kell egy use-case diagramot.![](https://github.com/VidarHUN/szamitogep-biztonsag/blob/master/diagrams/threat_usecase.png)
-
-Itt már csinálni kell a rendszer belső működéséről egy állapotgépet.
-
-![](https://github.com/VidarHUN/szamitogep-biztonsag/blob/master/diagrams/threat_assessment.png)
-
+-------töröl---------
 - Identify weaknesses – potential points of attack
 – Identify possible attack interfaces
 – Identify attack methods – threat agents
@@ -94,23 +95,23 @@ Itt már csinálni kell a rendszer belső működéséről egy állapotgépet.
   - Cyber crime organization
   - State sponsored attacker group
 – Abuse cases: how the system should not be used
+------eddig----------
 
-Ennél a pontnál használni kell a STRIDE-ot. (Spoofing, Tampering, Repudiation, Information disclosure, Denial of service, Elevation of privilege).
+## STRIDE
 
-- spoofing:
-  - Customer tries to delete a CAFF file
-  - Customer tries to add a file to their list of paid files without paying for it
-  - Customer tries to view another customer's personal data
+- Spoofing:
+  - User tries to delete a CAFF file
+  - User tries to add a file to their list of paid files without paying for it
+  - User tries to view another user's personal data
 
-
-- tampering:
+- Tampering:
   - Attacker tampers with any of the databases
   - CAFF files database: modifies, deletes or adds CAFF files
   - Comments database: deletes comments, or adds comments under a different user's name
   - User database: attacker tampers with the list of CAFF files the user paid for
 
 - Repudiation:
-  - customer tries to upload a CAFF file under a different name
+  - user tries to upload a CAFF file under a different name
 
 - Information disclosure:
   - attacker tries to extract data by SQL injection through the login interface
@@ -121,12 +122,17 @@ Ennél a pontnál használni kell a STRIDE-ot. (Spoofing, Tampering, Repudiation
 - Elevation of privilege:
   - an attacker gains admin access to Webshop by exploiting the fact that Webshop admin uses weak username and password combination
 
-## Component diagram
+### Abuse cases
 
-![](https://github.com/VidarHUN/szamitogep-biztonsag/blob/master/diagrams/component.png)
+- the list
+- goes
+- on
 
-The system consists of several components, which are shown in the figure above. The system provides
-a total of nine interfaces for users.
+# System architecture
+## Component diagram 
+
+Fig. 4. depicts the system components. The system provides
+a total of nine interfaces for users, in parallel with the use cases listed [here]().  
 
 - **CAFF payment**: Users can "buy" CAFF files through this interface.
 - **CAFF upload**: Through this interface, users can upload CAFF files.
@@ -138,14 +144,15 @@ a total of nine interfaces for users.
 - **Delete user**: The user can delete his account, as well as the administrator.
 - **CAFF Comment**: Users can add comments to CAFF files.
 
+![](https://github.com/VidarHUN/szamitogep-biztonsag/blob/master/diagrams/sec_component.png)  
+`Fig. 4. Component diagram with UMLSec profiles` 
+
 User, personal, and payment data are stored in the user database. There is a separate logical component
 for user data management. Comments and CAFF files will be stored using similar logic. Because you need to know 
 who the CAFF files belong to, therefore, to obtain the user's ID, an interface must be defined
 between the CAFF manager and the User data handler. For the same reason, an interface is also needed
 between the Comment handler component and the User data handler component and between the Payment handler
 and the User data handler. Besides all four logic components log their activities.
-
-![](https://github.com/VidarHUN/szamitogep-biztonsag/blob/master/diagrams/sec_component.png)
 
 The databases and the log are critical resources from the point of view of the system, which is why
 we labeled them with the `<<critical>>` stereotype. Critically important databases such as the CAFF

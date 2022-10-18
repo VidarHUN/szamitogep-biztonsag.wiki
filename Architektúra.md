@@ -2,9 +2,15 @@
 
 ## Identify the Target of Evaluation
 
-- Definiálni a rendszer határait és a rajtunk kívül álló komponensekkel való kommunikáció jelölése. ![](https://github.com/VidarHUN/szamitogep-biztonsag/blob/master/diagrams/system_environment.png)
-- Az így kapott ábrán támadhatósági pontokat jelölni és példákat adni arra, hogy hogyan támadható az.
-- The following picture shows us a simple use case diagramm. There are 2 actors who interract with the system. One of them is the User who can buy, upload, download and search for the CAFF files and they can comment the files. The other actor is the Administrator, it has limited options like delete CAFF files. They both can modify data.![](https://github.com/VidarHUN/szamitogep-biztonsag/blob/master/diagrams/functionality_usecase.png)
+High-level overview of the system, including communication with external components:
+![](https://github.com/VidarHUN/szamitogep-biztonsag/blob/master/diagrams/system_environment.png)  
+
+Vulnerable points: red broken lines. Possible attacks:
+    - DoS attack from user side
+    - Uploading malicious content
+    - Administrators abusing their privilidged access
+
+The following picture shows us a simple use case diagram. There are 2 actors who interract with the system. One of them is the User who can buy, upload, download and search for the CAFF files and they can comment the files. The other actor is the Administrator, it has limited options like delete CAFF files. They both can modify data.![](https://github.com/VidarHUN/szamitogep-biztonsag/blob/master/diagrams/functionality_usecase.png)
 
 ## Identify security requirements and objectives
 

@@ -150,7 +150,45 @@ the operation safety requirements to be ensured.
 
 ## Sequence diagrams
 
-Biztonság kritikus folyamatokat kell csak.
+The use cases' correct and incorrect versions are always represented on the same sequence diagram with the help of alt (alternative) blocks. Each use case has their own sequence diagram.
 
-> A diagramokat ezzel a UMLSec-cel kellene megcsinálni.
-***
+###  Sign up
+
+![signup](https://user-images.githubusercontent.com/61846206/196488974-c5bb5287-554a-4bc9-ad0d-0539fb48716f.png)
+
+### Sign in
+
+![signin](https://user-images.githubusercontent.com/61846206/196489284-d59cfad8-3a54-4b85-80b7-93a51cc7b177.png)
+
+### Admin deletes user
+
+![admindelete](https://user-images.githubusercontent.com/61846206/196489358-77e680fd-4b36-433f-b519-9f4848f7d625.png)
+
+### Admin manages data
+
+![adminmanagedata](https://user-images.githubusercontent.com/61846206/196489398-8ab81033-259e-4a89-9bf8-d53932643388.png)
+
+### User modifies their data
+
+![modify](https://user-images.githubusercontent.com/61846206/196489934-1cbc4f92-31d3-4ae8-8c29-cb65abe21edd.png)
+
+### User uploads CAFF file
+
+![caffupload](https://user-images.githubusercontent.com/61846206/196489492-44849d01-3c09-44c1-a98e-1bfe72e3bfa5.png)
+
+### User downloads CAFF file
+
+![caffdownload](https://user-images.githubusercontent.com/61846206/196489537-afe24268-6ba2-4c23-ad40-26c8b1a88721.png)
+
+### User searches CAFF file
+
+![caffsearch](https://user-images.githubusercontent.com/61846206/196489579-1ca9985d-57d0-4d0f-93eb-d27939ceac93.png)
+
+### User buys CAFF file
+
+![buy](https://user-images.githubusercontent.com/61846206/196489810-8343b50a-7116-44e1-8a5d-18ae53be491a.png)
+
+### User comments under CAFF file
+
+![comment](https://user-images.githubusercontent.com/61846206/196489854-d486be05-f1e3-4e81-9b68-e9402d1b519d.png)
+

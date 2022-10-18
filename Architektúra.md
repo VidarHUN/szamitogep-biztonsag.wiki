@@ -2,10 +2,11 @@
 
 ## Identify the Target of Evaluation
 
-High-level overview of the system, including communication with external components:
+High-level overview of the system, including communication with external components:  
+
 ![](https://github.com/VidarHUN/szamitogep-biztonsag/blob/master/diagrams/system_environment.png)  
 
-Vulnerable points: red broken lines. Possible attacks:
+Vulnerable points: red broken lines. Possible attacks:  
     - DoS attack from user side
     - Uploading malicious content
     - Administrators abusing their privilidged access

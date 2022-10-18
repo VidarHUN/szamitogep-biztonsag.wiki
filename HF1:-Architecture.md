@@ -1,19 +1,21 @@
-# Architecture
-
-## Identify the Target of Evaluation
+#Target of Evaluation
 
 High-level overview of the system, including communication with external components:  
 
 ![](https://github.com/VidarHUN/szamitogep-biztonsag/blob/master/diagrams/system_environment.png)  
+`Fig. 1. System environment`
 
 Vulnerable points: red broken lines. Possible attacks:  
     - DoS attack from user side  
     - Uploading malicious content  
-    - Administrators abusing their privilidged access  
+    - Administrators abusing their privilidged access
+
+## Use cases
 
 The following picture shows us a simple use case diagram. There are 2 actors who interract with the system. One of them is the User who can buy, upload, download and search for the CAFF files, and can also comment on uploaded files. The other actor is the Administrator, it has limited options like deleting CAFF files. They both can modify data, however, plain users can only modify their own user data.  
  
-![](https://github.com/VidarHUN/szamitogep-biztonsag/blob/master/diagrams/functionality_usecase.png)  
+![](https://github.com/VidarHUN/szamitogep-biztonsag/blob/master/diagrams/functionality_usecase.png)
+`Fig. 2. Functional use cases`
 
 ## Identify security requirements and objectives
 

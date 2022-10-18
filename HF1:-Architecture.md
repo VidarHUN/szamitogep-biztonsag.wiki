@@ -12,7 +12,7 @@ High-level overview of the system, including communication with external compone
 
 | **Use case ID** | **Description**                                             |
 |-----------------|:------------------------------------------------------------|
-| UC01            | Users should be able to register to the site.               |
+| UC01            | Users should be able to sign up to the site.                |
 | UC02            | Users with an account should be able to log in to the site. |
 | UC03            | Administrators should be able to delete other users' data.  |
 | UC04            | Administrators should be able to modify other users' data.  |

@@ -203,18 +203,17 @@ The use cases' correct and incorrect versions are always represented on the same
 ### User searches CAFF file
 
 ![caffsearch](https://github.com/VidarHUN/szamitogep-biztonsag/blob/master/diagrams/user_caffsearch.png)  
-`Fig. 11. Process of searching a CAFF file`
+`Fig. 11. Process of searching for a CAFF file`
 
 ----- biztos kell?---------------------------------------------------------------------------------
 ### User buys CAFF file
 
 ![buy](https://user-images.githubusercontent.com/61846206/196489810-8343b50a-7116-44e1-8a5d-18ae53be491a.png)  
-`Fig. 8. Process of uploading a CAFF file`
 -------eddig----------------------------------------------------------------------------------------  
 
 ### User comments under CAFF file
 
 ![comment](https://github.com/VidarHUN/szamitogep-biztonsag/blob/master/diagrams/user_comment.png)  
-`Fig. 12. Process of uploading a CAFF file`
+`Fig. 12. Process of commenting on a CAFF file`
 
 # Security Testing

@@ -25,6 +25,8 @@ High-level overview of the system, including communication with external compone
 | UC06            | Users should be able to download CAFF files from the site.  |
 | UC07            | User should be able to search between uploaded CAFF files.  |
 | UC08            | Users should be able to comment on uploaded CAFF files.     |
+
+### Use case diagram
  
 ![](https://github.com/VidarHUN/szamitogep-biztonsag/blob/master/diagrams/usecase.png)  
 `Fig. 2. Use case diagram depicting the two user types`

@@ -1,4 +1,4 @@
-# Architektúra
+# Architecture
 
 ## Identify the Target of Evaluation
 

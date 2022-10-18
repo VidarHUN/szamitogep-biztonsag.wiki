@@ -132,7 +132,7 @@ High-level overview of the system, including communication with external compone
 ## Component diagram 
 
 Fig. 4. depicts the system components. The system provides
-a total of nine interfaces for users, in parallel with the use cases listed [here]().  
+a total of nine interfaces for users, in parallel with the use cases listed [above](https://github.com/VidarHUN/szamitogep-biztonsag/wiki/HF1:-Architecture#use-cases).  
 
 - **CAFF payment**: Users can "buy" CAFF files through this interface.
 - **CAFF upload**: Through this interface, users can upload CAFF files.

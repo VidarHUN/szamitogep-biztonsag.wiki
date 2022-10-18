@@ -11,7 +11,8 @@ Vulnerable points: red broken lines. Possible attacks:
     - Uploading malicious content  
     - Administrators abusing their privilidged access  
 
-The following picture shows us a simple use case diagram. There are 2 actors who interract with the system. One of them is the User who can buy, upload, download and search for the CAFF files and they can comment the files. The other actor is the Administrator, it has limited options like delete CAFF files. They both can modify data.![](https://github.com/VidarHUN/szamitogep-biztonsag/blob/master/diagrams/functionality_usecase.png)
+The following picture shows us a simple use case diagram. There are 2 actors who interract with the system. One of them is the User who can buy, upload, download and search for the CAFF files, and can also comment on uploaded files. The other actor is the Administrator, it has limited options like deleting CAFF files. They both can modify data, however, plain users can only modify their own user data.  
+![](https://github.com/VidarHUN/szamitogep-biztonsag/blob/master/diagrams/functionality_usecase.png)  
 
 ## Identify security requirements and objectives
 
@@ -52,8 +53,6 @@ The following picture shows us a simple use case diagram. There are 2 actors who
   6. Auditing:
       - sign in attempts, data modification must be recorded
       - logging
-
-Egy listát kellene adni arra, hogy az egyes pontok szerint milyen támadásokat lehet a rendszer ellen csinálni és azok ellen, hogyan lehet védekezni.
 
 ## Threat assessment
 

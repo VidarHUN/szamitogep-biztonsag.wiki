@@ -65,7 +65,7 @@ Egy listát kellene adni arra, hogy az egyes pontok szerint milyen támadásokat
 
 Megnevezni, hogy a mi rendszerünkben milyen assetek vannak és azok hogyan érhetőek el.
 
-Itt már csinálni kell egy use-case diagramot.
+Itt már csinálni kell egy use-case diagramot.![](https://github.com/VidarHUN/szamitogep-biztonsag/blob/master/diagrams/threat_usecase.png)
 
 Itt már csinálni kell a rendszer belső működéséről egy állapotgépet.
 

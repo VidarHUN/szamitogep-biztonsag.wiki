@@ -176,15 +176,12 @@ The use cases' correct and incorrect versions are always represented on the same
 # Security Testing
 
 For the functional testing we are planning to do the following tests:
-* **Unit tests For all/the important methods. ???akarunk ilyent???**
 * Component tests, where we will test the components seperatly. 
 * Integration test to see how the system as a whole works.
 	
-The functional tests will be performed as **Black/White box melyik legyen ???** tests and aim to check the dynamic behavior of the components.
+The functional tests will be performed as Black box tests and aim to check the dynamic behavior of the components.
 
-We are going to use Python as our main language we choosed PEP-8 [FYI](https://peps.python.org/pep-0008/) as our coding standard. We will 
-use the tool Flake8 [FYI](https://flake8.pycqa.org/en/latest/) which will check the code according to PEP-8 rules.
-However Flake8 does not ckeck the code from security point,  thus we will use [Bandit](https://bandit.readthedocs.io/en/latest/start.html)??[Semgrep](https://semgrep.dev/docs/)??[Pychecker](https://pychecker.sourceforge.net/)???
+We are going to use Python as our main language, and we chose [PEP-8](https://peps.python.org/pep-0008/) as our coding standard. We will use the tool [Flake8](https://flake8.pycqa.org/en/latest/) to check the adherence of the chosen coding standard.
+However, Flake8 does not ckeck the code from a security point of view. A possible solution is to use [Bandit](https://bandit.readthedocs.io/en/latest/start.html)??[Semgrep](https://semgrep.dev/docs/)??[Pychecker](https://pychecker.sourceforge.net/)???
 
-For the dynamic testing of the CAFF parser we will use Valgrind, a tool that helps find memory leaks. Another tool
-that we will also use for dynamic testing is fuzzing method, and the program for this will be AFL.
+For the dynamic testing of the CAFF parser we will use Valgrind, a tool that helps finding memory leaks. Another tool that we will also use for dynamic testing is fuzzing method, and the program for this will be AFL.

@@ -156,7 +156,7 @@ The use cases' correct and incorrect versions are always represented on the same
 
 ### User downloads CAFF file
 
-![caffdownload](https://github.com/VidarHUN/szamitogep-biztonsag/blob/master/diagrams/user_download.png)  
+![caffdownload](https://github.com/VidarHUN/szamitogep-biztonsag/blob/master/diagrams/user_caffdownload.png)  
 `Fig. 10. Process of downloading a CAFF file`
 
 ### User searches CAFF file

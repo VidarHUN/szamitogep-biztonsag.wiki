@@ -31,36 +31,17 @@ High-level overview of the system, including communication with external compone
 ![](https://github.com/VidarHUN/szamitogep-biztonsag/blob/master/diagrams/usecase.png)  
 `Fig. 2. Use case diagram depicting the two user types`
 
-## Security requirements and objectives
-### Security requirements (CIA + 3A)
-
-  - Confidentiality
-      - read access: each user its **own** personal data, admin anything
-  - Integrity
-      - write access: each user can modify their **own** personal data, admin anything
-      - editing comments: each user can edit/delete only their own comments
-      - deleting CAFF: only admin can delete CAFF files
-  - Availability
-      - users should be able to create accounts at any time
-      - admins should be able to log in at any time
-  - Authentication
-      - each user (including admins) can only use the system after a successful login
-      - each user can create a user account
-  - Authorization
-      - editing user data, deletion of CAFF files can be done by admins
-  - Auditing (aka non-repudiation)
-      - every user/admin action must be logged
-
-### Security requirements & objectives  
+## Security requirements & objectives  
 
 | Category | Security requirement | Security objective |
 |--|:--|:--|
 | Confidentiality | Protection of personal data from external/internal attackers. | encryption, access control |
 | Integrity | Users should be able to edit their own comments only. | access control |
+| Integrity | Only admins should be able to modify/delete data. | access control |
 | Availability | The system should be available for admins at any time. | protection against DoS, UPS |
-| Authentication | Users can only use the system after a successful login attempt. | user authentication |
-| Authorization | Only admin users should have access to admin view/tools. | user management, access control |
-| Auditing | Sign in attempts, data modification must be recorded. | logging |
+| Authentication | Users (including admins) can only use the system after a successful login attempt. | user authentication |
+| Authorization | Only admin users should have access to admin view/tools/options. | user management, access control |
+| Auditing | Sign in attempts, data modification/deletion must be recorded. | logging |
 
 # Threat, risk, vulnerability assessment
 
@@ -70,32 +51,15 @@ High-level overview of the system, including communication with external compone
   - physical (equipment):
     - Servers, network hardware
   - human
-    - u
+    - users
+    - admins
   - logical (data and information stored and/or processed):
-    - lol asd
-
------ ez törölhető sztem ----
-– Document use cases of the system (iteratively)
-  - Take a typical scenario
-  - What are the physical and human assets involved?
-  - Which logical assets exist in the physical assets?
-  - Which logical assets are handled by human assets?
-----------------------eddig-----------------
+    - sensitive user data
+    - CAFF files
+    - payment records (feuture supported in later releases)  
 
 ![](https://github.com/VidarHUN/szamitogep-biztonsag/blob/master/diagrams/threat_assessment.png)  
 `Fig. 3. Data flow diagram of the system after the analysis of each use case`  
-
--------töröl---------
-- Identify weaknesses – potential points of attack
-– Identify possible attack interfaces
-– Identify attack methods – threat agents
-  - Script kiddie
-  - Hacktivist group
-  - Disgruntled employee
-  - Cyber crime organization
-  - State sponsored attacker group
-– Abuse cases: how the system should not be used
-------eddig----------
 
 ## STRIDE
 
@@ -124,9 +88,9 @@ High-level overview of the system, including communication with external compone
 
 ### Abuse cases
 
-- the list
-- goes
-- on
+- User tries to upload other file formats.
+- User uploads file disguised as CAFF (but created with wrong encoding).
+- Admin abuses priviliged access to the system.
 
 # System architecture
 ## Component diagram 
@@ -182,13 +146,7 @@ The use cases' correct and incorrect versions are always represented on the same
 ### Admin manages data
 
 ![adminmanagedata](https://github.com/VidarHUN/szamitogep-biztonsag/blob/master/diagrams/admin_managedata.png)  
-`Fig. 8. Process of managing user data`
-
----------biztos kell?------------------------------------
-### User modifies their data
-
-![modify](https://user-images.githubusercontent.com/61846206/196489934-1cbc4f92-31d3-4ae8-8c29-cb65abe21edd.png)
--------------eddig--------------------------------------------------------------------------------  
+`Fig. 8. Process of managing user data` 
 
 ### User uploads CAFF file
 
@@ -205,16 +163,15 @@ The use cases' correct and incorrect versions are always represented on the same
 ![caffsearch](https://github.com/VidarHUN/szamitogep-biztonsag/blob/master/diagrams/user_caffsearch.png)  
 `Fig. 11. Process of searching for a CAFF file`
 
------ biztos kell?---------------------------------------------------------------------------------
 ### User buys CAFF file
 
 ![buy](https://user-images.githubusercontent.com/61846206/196489810-8343b50a-7116-44e1-8a5d-18ae53be491a.png)  
--------eddig----------------------------------------------------------------------------------------  
+`Fig. 12. Process of buying a CAFF file`
 
 ### User comments under CAFF file
 
 ![comment](https://github.com/VidarHUN/szamitogep-biztonsag/blob/master/diagrams/user_comment.png)  
-`Fig. 12. Process of commenting on a CAFF file`
+`Fig. 13. Process of commenting on a CAFF file`
 
 # Security Testing
 

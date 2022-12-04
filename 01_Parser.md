@@ -51,12 +51,15 @@ For the parts containing texts in the CIFF header, and the correct conversion of
 
 ### AFL
 Fuzzing with AFL included files that were modified in different parts of the metadata blocks to be invalid. The program successfully stops throwing the correct exception.
+![AFL testing with different exceptions](https://github.com/VidarHUN/szamitogep-biztonsag/blob/master/parser/doc/afl.png)
 
 
 
 ### Valgrind
 Successful dynamic tests on valid and invalid inputs.
 
+![Valgrind with valid input](https://github.com/VidarHUN/szamitogep-biztonsag/blob/master/parser/doc/valgrind.png)
+![Valgrind with invalid input](https://github.com/VidarHUN/szamitogep-biztonsag/blob/master/parser/doc/valgrind2.png)
 
 
 

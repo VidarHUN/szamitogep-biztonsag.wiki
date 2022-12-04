@@ -56,7 +56,7 @@ Fuzzing with AFL included files that were modified in different parts of the met
 
 
 ### Valgrind
-Successful dynamic tests on valid and invalid inputs.
+Successful dynamic tests on valid and invalid inputs. In cases where there was a problem with memory allocation (e.g. invalid size written in the file) even Valgring showed an error, but these cases are covered too with exceptions, so the program itself exits with an error code.
 
 ![Valgrind with valid input](https://github.com/VidarHUN/szamitogep-biztonsag/blob/master/parser/doc/valgrind.png)
 ![Valgrind with invalid input](https://github.com/VidarHUN/szamitogep-biztonsag/blob/master/parser/doc/valgrind2.png)

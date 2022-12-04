@@ -28,6 +28,8 @@ We tested manually and we was aware about these things:
 - Every API endpoint working or not.
 - Can we create HTTP request to the backend.
 
+We also tested the backend code with Bandit to find security issues. The only finding had low priority. It was about an unchecked input but it happend in a subprocess where we run the parser. We did the input validation there. So we ignored the problem.
+
 ## Instructions to deploy
 
 [README.md](https://github.com/VidarHUN/szamitogep-biztonsag/blob/master/backend/README.md)

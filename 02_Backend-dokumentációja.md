@@ -20,8 +20,13 @@ To serve our API we chooses `uWSGI`. With `uWSGI` you can host your services thr
 - **GET https://localhost:8443/<caff>/meta**: Return meta information about the CAFF file. (Creator, date, title, etc.)
 - **DELETE https://localhost:8443/<caff>**: Delete GIF and the meta file from the server.
 
-
 ## Testing
+
+We tested manually and we was aware about these things:
+
+- The HTTP packet comes in a TLS tunnel or not.
+- Every API endpoint working or not.
+- Can we create HTTP request to the backend.
 
 ## Instructions to deploy
 

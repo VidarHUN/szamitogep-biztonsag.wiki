@@ -1,1 +1,0 @@
-Házi feladat implementációja

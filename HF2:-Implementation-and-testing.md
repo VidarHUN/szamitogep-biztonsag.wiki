@@ -4,7 +4,7 @@
 
 - [Parser](https://github.com/VidarHUN/szamitogep-biztonsag/wiki/HF2_01:-Parser)
 - [Backend](https://github.com/VidarHUN/szamitogep-biztonsag/wiki/HF2_02:-Backend)
-- [Frontend](https://github.com/VidarHUN/szamitogep-biztonsag/wiki/HF2_03:-Frontend)
+- [Frontend](https://github.com/VidarHUN/szamitogep-biztonsag/wiki/03_Frontend-dokument%C3%A1ci%C3%B3ja)
 
 ## State of the work
 

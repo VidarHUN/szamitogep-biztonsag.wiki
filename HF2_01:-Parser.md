@@ -49,6 +49,21 @@ For the parts containing texts in the CIFF header, and the correct conversion of
 
 ## Testing
 
+### Flawfinder
+We checked  the C++ code with a static code analyzer called [Flawfinder](https://dwheeler.com/flawfinder/). Most of the errors were related to the external JSON library we chose, which is unfortunately out of our scope. If it truly contains serious security issues, than its usage should be neglected and a safer implementation should be applied. 
+ 
+There were some warnings, however, regarding our own code as well. These warning were mainly about the use of statically-sized arrays and potential buffer overflows, but we deemed it as non-issue, since these statically-sized buffers are only used in a context in which the user cannot specify the amount of data to be written into the buffers.  
+There were two other warnings that did not fit in the previous category:
+- potential security risk with unhandled string lengths in some older implementations of _getopt_
+- potential risk of [CWE-367] when opening the source caff file.
+
+Our response to these warnings:
+- some research on the topic showed that GNU getopt as of today does not implement the originally specified ideas for parsing arguments exactly for this reason
+- We introduced a simple file extension check and a check for symlinks. Other that that, we think TOCTTOU should not pose a big threat since:
+    - if somehow a file other than a caff would be opened, only read access in granted, and the parser would stop at the first invalid byte sequence
+    - there is a slight chance that the unintended file contains information that matches the CAFF requirements, in which case a useless GIF is created
+
+
 ### AFL
 Fuzzing with AFL included files that were modified in different parts of the metadata blocks to be invalid. The program successfully stops throwing the correct exception.
 ![AFL testing with different exceptions](https://github.com/VidarHUN/szamitogep-biztonsag/blob/master/parser/doc/afl.png)

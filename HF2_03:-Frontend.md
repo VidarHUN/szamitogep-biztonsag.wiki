@@ -61,15 +61,13 @@ Az egyes listaelemekre kattinva továbbjutunk azok részletes oldalára, ahol na
 
 ### WebShopItemPage
 
-![](https://i.ibb.co/bzwfT0x/Screenshot-20221204-231819-My-Application.jpg)
-
-![](https://i.ibb.co/2jRWW9j/Screenshot-20221204-231825-My-Application.jpg)
+![](https://github.com/VidarHUN/szamitogep-biztonsag/blob/master/docs/FrontendPic/SelectedCaff.png)
 
 A képet itt nagyobb méretben is megtekinthetjük, valamint böngészhetjük a megjegyzéseket.
 
 ### ProfilMenuPage
 
-![](https://i.ibb.co/kgZKLYK/Screenshot-20221204-231838-My-Application.jpg)
+![](https://github.com/VidarHUN/szamitogep-biztonsag/blob/master/docs/FrontendPic/ProfileView.png)
 
 Itt kijelentkezhet a felhasználó, esetleg átnavigálhat a profilja megtekintéséhez, vagy a profil szerkesztéséhez.
 

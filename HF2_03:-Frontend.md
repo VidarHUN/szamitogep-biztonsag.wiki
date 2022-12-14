@@ -1,4 +1,4 @@
-# Frontend dokumentáció
+# Frontend Documentation
 
 A felhasználói felület használata során a lehetőség van az applikációban a következő műveletek végrehajtására:
 

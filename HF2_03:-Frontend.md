@@ -42,8 +42,7 @@ A regisztrációs oldalon felhasználónév, email cím és jelszó segítségé
 
 ### SignInPage
 
-https://github.com/VidarHUN/szamitogep-biztonsag/blob/master/docs/FrontendPic/Login.png
-
+![](https://github.com/VidarHUN/szamitogep-biztonsag/blob/master/docs/FrontendPic/Login.png)
 A bejelentkező oldalon a felhasználó a regisztrációnál megadott email cím és jelszó kombinációval tud belépni az alkalmazásba.
 
 ### HomePage
@@ -73,7 +72,7 @@ Itt kijelentkezhet a felhasználó, esetleg átnavigálhat a profilja megtekint�
 
 ### ProfilSettingPage
 
-https://github.com/VidarHUN/szamitogep-biztonsag/blob/master/docs/FrontendPic/EditProfile.png
+![](https://github.com/VidarHUN/szamitogep-biztonsag/blob/master/docs/FrontendPic/EditProfile.png)
 
 A felhasználó itt törölheti a profilját, vagy beállíthatja a felhasználónevét, jelszavát, esetleg új jelszót állíthat be a profiljához.
 

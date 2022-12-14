@@ -59,7 +59,7 @@ There were two other warnings that did not fit in the previous category:
 
 Our response to these warnings:
 - some research on the topic showed that GNU getopt as of today does not implement the originally specified ideas for parsing arguments exactly for this reason
-- We introduced a simple file extension check and a check for symlinks. Other that that, we think TOCTTOU should not pose a big threat since:
+- We introduced a simple file extension check and a check for symlinks, and for this we had to step up from C++14 standard to C++17. Other that that, we think TOCTTOU should not pose a big threat since:
     - if somehow a file other than a caff would be opened, only read access in granted, and the parser would stop at the first invalid byte sequence
     - there is a slight chance that the unintended file contains information that matches the CAFF requirements, in which case a useless GIF is created
 

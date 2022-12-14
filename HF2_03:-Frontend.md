@@ -42,7 +42,7 @@ A regisztrációs oldalon felhasználónév, email cím és jelszó segítségé
 
 ### SignInPage
 
-![](https://i.ibb.co/McsRfhZ/Screenshot-20221204-231919-My-Application.jpg)
+![](https://easyupload.io/2lokxo)
 
 A bejelentkező oldalon a felhasználó a regisztrációnál megadott email cím és jelszó kombinációval tud belépni az alkalmazásba.
 

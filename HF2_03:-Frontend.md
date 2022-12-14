@@ -42,7 +42,7 @@ A regisztrációs oldalon felhasználónév, email cím és jelszó segítségé
 
 ### SignInPage
 
-![](https://easyupload.io/2lokxo)
+https://github.com/VidarHUN/szamitogep-biztonsag/blob/master/docs/FrontendPic/Login.png
 
 A bejelentkező oldalon a felhasználó a regisztrációnál megadott email cím és jelszó kombinációval tud belépni az alkalmazásba.
 
@@ -73,15 +73,21 @@ Itt kijelentkezhet a felhasználó, esetleg átnavigálhat a profilja megtekint�
 
 ### ProfilSettingPage
 
-![](https://i.ibb.co/prR609V/Screenshot-20221204-231852-My-Application.jpg)
+https://github.com/VidarHUN/szamitogep-biztonsag/blob/master/docs/FrontendPic/EditProfile.png
 
 A felhasználó itt törölheti a profilját, vagy beállíthatja a felhasználónevét, jelszavát, esetleg új jelszót állíthat be a profiljához.
 
 ### ProfilCheckPage
 
-![](https://i.ibb.co/rtwMcTJ/Screenshot-20221204-231845-My-Application.jpg)
+![](com/VidarHUN/szamitogep-biztonsag/blob/master/docs/FrontendPic/EditProfile.png)
 
 A felhasználó itt megtekintheti a jelenlegi adatait.
+
+### AdminPage
+
+![](https://github.com/VidarHUN/szamitogep-biztonsag/blob/master/docs/FrontendPic/AdminUsers.png)
+
+Admin a láthatja az adatbázisban tárolt felhasználókat, viszont más nem admin felhasználóknak ilyenkor egy üres képernyő jelenik meg.
 
 ## Kliens tesztelése
 

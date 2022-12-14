@@ -48,13 +48,13 @@ A bejelentkező oldalon a felhasználó a regisztrációnál megadott email cím
 
 ### HomePage
 
-![](https://i.ibb.co/G7PYn6p/Screenshot-20221204-231803-My-Application.jpg)
+![](https://github.com/VidarHUN/szamitogep-biztonsag/blob/master/docs/FrontendPic/Menu.png)
 
 A kezdőoldal, amiven bejelentkezés vagy az app megnyitása után először találkozunk. Innen egyrészt elérhetőek a főbb képernyők, amelyek egyébként a navigation bar-on is, valamint fontosabb tevékenységeket is indíthat a felhasználó innen (pl. kijelentkezés).
 
 ### WebShopPage
 
-![](https://i.ibb.co/QJQVwPb/Screenshot-20221204-231808-My-Application.jpg)
+![](https://github.com/VidarHUN/szamitogep-biztonsag/blob/master/docs/FrontendPic/Caffs.png)
 
 A képek böngészését lehetővé tevő képernyő, itt RecyclerView használtam a képek megjelenítésére, ehhez létre kellett hoznom egy RecyclerView elem XML leírását, Model-t a képekhez, valamint egy Adaptert ami ezeket kezeli és átadja a RecyclerView-nak. Az oldal megnyitásakor lekérjük a backend-től a CAFF-ok aktuális listáját, ebből hozzuk létre a listát a képernyőn.
 Az egyes listaelemekre kattinva továbbjutunk azok részletes oldalára, ahol nagyobb méretben is megtekinthető a CAFF.

@@ -55,7 +55,7 @@ We checked  the C++ code with a static code analyzer called [Flawfinder](https:/
 There were some warnings, however, regarding our own code as well. These warning were mainly about the use of statically-sized arrays and potential buffer overflows, but we deemed it as non-issue, since these statically-sized buffers are only used in a context in which the user cannot specify the amount of data to be written into the buffers.  
 There were two other warnings that did not fit in the previous category:
 - potential security risk with unhandled string lengths in some older implementations of _getopt_
-- potential risk of [CWE-367] when opening the source caff file.
+- potential risk of [CWE-367](https://cwe.mitre.org/data/definitions/367.html) when opening the source caff file.
 
 Our response to these warnings:
 - some research on the topic showed that GNU getopt as of today does not implement the originally specified ideas for parsing arguments exactly for this reason

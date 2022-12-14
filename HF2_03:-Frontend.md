@@ -1,20 +1,20 @@
-# Frontend Documentation
+# Frontend dokumentáció
 
 A felhasználói felület használata során a lehetőség van az applikációban a következő műveletek végrehajtására:
 
 Regisztráció
 Bejelentkezés
 Kijelentkezés
-Felhasználói profil törlése
 Böngészés a feltöltött CAFF fájlok között
-CAFF feltöltése
-Admin felhasználó
-Kommentek böngészése
+Felhasználó láthatja és módosíthatja a saját adatait
+Admin felhasználó, aki látja a többi usert
 
-(A következőket időhiány miatt nem sikerült megvalósítani:
-Böngészés a feltöltött CAFF-ok közt
-Komment írása a kiválasztott CAFF fájlhoz
-)
+Az alábbi funkciók még nem készültek el a frontend oldalán:
+Felhasználói profil törlése
+CAFF feltöltése, letöltése
+Kommentek böngészése, írása
+
+
 
 ### A frontend felépítése
 A frontend szerkezete több részre bomlik az egyes komponensek funkcionalitása alapján. Található az applikációban:

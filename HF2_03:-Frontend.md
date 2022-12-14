@@ -78,7 +78,7 @@ A felhasználó itt törölheti a profilját, vagy beállíthatja a felhasznál�
 
 ### ProfilCheckPage
 
-![](com/VidarHUN/szamitogep-biztonsag/blob/master/docs/FrontendPic/EditProfile.png)
+![](https://github.com/VidarHUN/szamitogep-biztonsag/blob/master/docs/FrontendPic/GetUsrData.png)
 
 A felhasználó itt megtekintheti a jelenlegi adatait.
 
